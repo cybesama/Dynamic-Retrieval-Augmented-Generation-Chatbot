@@ -69,7 +69,7 @@ A clean, interactive web interface built with **Streamlit**.
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/AniketOP/Echo-RAG.git](https://github.com/AniketOP/Echo-RAG.git)
-cd Echo-RAG
+git clone [https://github.com/cybesama/Dynamic-Retrieval-Augmented-Generation-Chatbot.git])
+cd Dynamic-Retrieval-Augmented-Generation-Chatbot
 
-Built by Aniket Kumar
+Built by pradeep dheenraj singh
